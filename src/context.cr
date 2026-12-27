@@ -9,7 +9,7 @@ class Fiber
   # The values can be shadowed by calling `with_values` nested.
   def with_values(**kwargs, &)
     previous = value_context
-    new_metadata = previous.extend(kwargs) unless kwargs.empty?
+    new_metadata = kwargs.empty? ? previous : previous.extend(kwargs)
     begin
       @value_context = new_metadata
       yield

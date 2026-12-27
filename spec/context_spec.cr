@@ -67,4 +67,14 @@ describe Fiber do
       end
     end
   end
+
+  it "keeps the values when with_values is called without arguments" do
+    f = Fiber.current
+
+    f.with_values foo: "123" do
+      f.with_values do
+        f[:foo].should eq "123"
+      end
+    end
+  end
 end
