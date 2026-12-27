@@ -7,6 +7,8 @@ tagged via `make tag`).
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-27
+
 ### Fixed
 
 - `with_values` without any arguments hid all inherited values in its block.
