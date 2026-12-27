@@ -7,6 +7,10 @@ tagged via `make tag`).
 
 ## [Unreleased]
 
+### Fixed
+
+- `with_values` without any arguments hid all inherited values in its block.
+
 ## [0.1.2] - 2026-10-11
 
 - Upgraded to ameba 1.7.0 and standardized the CI pipeline (split lint/test
